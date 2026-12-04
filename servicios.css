@@ -200,3 +200,11 @@ h2 em{font-style:italic;color:var(--gl)}
 @media(max-width:1180px){.revelation-price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.revelation-price-photo{height:390px}}
 @media(max-width:700px){.revelation-price-grid{grid-template-columns:minmax(0,1fr);gap:18px}.revelation-price-photo{height:min(112vw,440px);min-height:340px;padding:12px}.revelation-price-copy{padding:21px}.revelation-detail-dialog{width:min(560px,94vw);max-height:92dvh}.revelation-detail-dialog[open]{display:block}.revelation-detail-image{height:42dvh;min-height:270px;max-height:390px;padding:20px;border-right:0;border-bottom:1px solid rgba(201,168,76,.2)}.revelation-detail-image img{max-height:38dvh}.revelation-detail-copy{padding:28px 24px 24px}.revelation-detail-copy h2{font-size:2rem}.revelation-detail-price{margin:20px 0 13px}.revelation-detail-whatsapp{width:100%}}
 @media(prefers-reduced-motion:reduce){.revelation-price-card,.revelation-detail-dialog[open]{animation:none}.revelation-price-card,.revelation-price-photo img,.revelation-details-button,.revelation-detail-close{transition:none}}
+
+/* Previews apaisadas para que la decoración se reconozca a primera vista */
+.revelation-price-photo{display:block!important;position:relative!important;width:100%!important;height:auto!important;min-height:0!important;aspect-ratio:4/3!important;padding:0!important;overflow:hidden!important;background:#10100f!important}
+.revelation-price-photo img{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:center!important;filter:none!important;transition:transform .4s ease,filter .4s ease}
+.revelation-price-card:hover .revelation-price-photo img{transform:scale(1.035);filter:saturate(1.08) brightness(1.04)}
+.revelation-photo-hint{z-index:1}
+@media(max-width:1180px){.revelation-price-photo{height:auto!important;aspect-ratio:4/3!important}}
+@media(max-width:700px){.revelation-price-photo{height:auto!important;min-height:0!important;aspect-ratio:4/3!important;padding:0!important}}
