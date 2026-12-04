@@ -143,3 +143,25 @@ h2 em{font-style:italic;color:var(--gl)}
 .feature-video-player{align-self:stretch!important;justify-self:stretch!important;width:100%!important;max-width:none!important;min-height:0!important;height:100%;display:grid!important;grid-template-rows:minmax(0,1fr) auto;align-content:stretch;padding:14px!important;aspect-ratio:auto!important}
 .feature-video-player video{display:block;width:100%!important;height:100%!important;min-width:0;min-height:0!important;max-height:none!important;aspect-ratio:auto!important;object-fit:cover!important;object-position:center;border-radius:3px}
 @media(max-width:760px){.feature-video{align-items:start}.feature-video-player{justify-self:center!important;width:min(100%,540px)!important;height:auto;aspect-ratio:9/16!important;min-height:0!important}.feature-video-player video{width:100%!important;height:100%!important;min-height:0!important;aspect-ratio:auto!important;object-fit:cover!important}}
+
+/* Tarifas de decoración para la página de revelación de sexo */
+.revelation-pricing{position:relative;background:radial-gradient(ellipse at 50% 0,rgba(201,168,76,.075),transparent 58%)}
+.revelation-pricing h2{max-width:900px}
+.revelation-price-note{margin:26px 0 34px;padding:20px 24px;border:1px solid rgba(201,168,76,.42);border-left:3px solid var(--gold);background:linear-gradient(110deg,rgba(201,168,76,.10),rgba(255,255,255,.025));color:var(--t1);font-size:.95rem;line-height:1.75}
+.revelation-price-note strong{color:var(--gl)}
+.revelation-price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.revelation-price-card{min-width:0;overflow:hidden;border:1px solid rgba(201,168,76,.25);background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.018));transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.revelation-price-card:hover{transform:translateY(-4px);border-color:rgba(201,168,76,.7);box-shadow:0 18px 42px rgba(0,0,0,.24)}
+.revelation-price-photo{height:310px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at center,rgba(201,168,76,.09),rgba(0,0,0,.18) 68%)}
+.revelation-price-photo img{width:100%;height:100%;object-fit:contain;display:block}
+.revelation-price-copy{padding:22px 23px 24px;display:flex;flex-direction:column;min-height:260px}
+.revelation-price-kicker{font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.revelation-price-copy h3{margin:8px 0 10px;color:var(--white);font-family:var(--fd);font-size:1.55rem;font-weight:400;line-height:1.15}
+.revelation-price-copy p{margin:0;color:var(--t1);font-size:.9rem;font-weight:300;line-height:1.7}
+.revelation-price-value{margin-top:auto;padding-top:20px;display:flex;align-items:end;justify-content:space-between;gap:12px;border-top:1px solid rgba(201,168,76,.25)}
+.revelation-price-value span{color:var(--t2);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;line-height:1.4}
+.revelation-price-value strong{color:var(--gl);font-family:var(--fd);font-size:2rem;font-weight:600;white-space:nowrap}
+.revelation-price-footer{margin-top:32px;padding:24px 26px;display:flex;align-items:center;justify-content:space-between;gap:24px;border:1px solid rgba(201,168,76,.3);background:rgba(255,255,255,.025)}
+.revelation-price-footer p{margin:0;max-width:650px;color:var(--t1);line-height:1.7}
+@media(max-width:1180px){.revelation-price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.revelation-price-grid{grid-template-columns:1fr;gap:16px}.revelation-price-note{padding:17px 18px;margin:20px 0 25px}.revelation-price-photo{height:330px}.revelation-price-copy{min-height:0;padding:19px}.revelation-price-value{margin-top:20px}.revelation-price-footer{align-items:stretch;flex-direction:column;padding:20px}.revelation-price-footer .btn-gold{text-align:center}}
