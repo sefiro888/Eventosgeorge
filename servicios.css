@@ -165,3 +165,38 @@ h2 em{font-style:italic;color:var(--gl)}
 .revelation-price-footer p{margin:0;max-width:650px;color:var(--t1);line-height:1.7}
 @media(max-width:1180px){.revelation-price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.revelation-price-grid{grid-template-columns:1fr;gap:16px}.revelation-price-note{padding:17px 18px;margin:20px 0 25px}.revelation-price-photo{height:330px}.revelation-price-copy{min-height:0;padding:19px}.revelation-price-value{margin-top:20px}.revelation-price-footer{align-items:stretch;flex-direction:column;padding:20px}.revelation-price-footer .btn-gold{text-align:center}}
+
+/* Catálogo de revelación: fotografías completas y detalle ampliado */
+.revelation-pricing-inner{width:100%;max-width:1580px;margin-inline:auto;min-width:0}
+.revelation-price-grid{width:100%;max-width:100%;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.revelation-price-card{display:flex;flex-direction:column;min-width:0;max-width:100%;animation:revelationCardIn .6s both}
+.revelation-price-card:nth-child(2){animation-delay:.06s}.revelation-price-card:nth-child(3){animation-delay:.12s}.revelation-price-card:nth-child(4){animation-delay:.18s}.revelation-price-card:nth-child(5){animation-delay:.24s}.revelation-price-card:nth-child(6){animation-delay:.30s}
+@keyframes revelationCardIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.revelation-price-photo{position:relative;width:100%;height:420px;min-height:0;padding:16px;border:0;border-bottom:1px solid rgba(201,168,76,.22);cursor:zoom-in;background:radial-gradient(ellipse at center,rgba(201,168,76,.13),rgba(7,7,7,.8) 75%);overflow:hidden}
+.revelation-price-photo img{display:block;width:auto!important;height:100%!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;filter:drop-shadow(0 10px 24px rgba(0,0,0,.42));transition:transform .35s ease,filter .35s ease}
+.revelation-price-card:hover .revelation-price-photo img{transform:scale(1.025);filter:drop-shadow(0 12px 28px rgba(201,168,76,.2))}
+.revelation-photo-hint{position:absolute;right:13px;bottom:13px;padding:8px 11px;border:1px solid rgba(201,168,76,.45);border-radius:999px;background:rgba(8,8,8,.82);color:var(--gl);font:500 .68rem var(--fb);letter-spacing:.04em;opacity:.92}
+.revelation-price-copy{flex:1;min-height:0}
+.revelation-details-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:18px;padding:12px 14px;border:1px solid rgba(201,168,76,.38);background:rgba(201,168,76,.055);color:var(--gl);font:500 .77rem var(--fb);letter-spacing:.035em;cursor:pointer;transition:background .22s ease,border-color .22s ease,transform .22s ease}
+.revelation-details-button:hover,.revelation-details-button:focus-visible{background:rgba(201,168,76,.14);border-color:var(--gl);transform:translateY(-2px)}
+.revelation-price-open:focus-visible,.revelation-details-button:focus-visible,.revelation-detail-close:focus-visible{outline:2px solid var(--gl);outline-offset:3px}
+.revelation-detail-dialog{position:fixed;inset:0;margin:auto;padding:0;width:min(1080px,94vw);max-width:1080px;max-height:90dvh;overflow:auto;border:1px solid rgba(201,168,76,.54);border-radius:8px;background:linear-gradient(145deg,#191611,#090909 70%);color:var(--t1);box-shadow:0 28px 100px rgba(0,0,0,.72)}
+.revelation-detail-dialog[open]{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);animation:revelationDialogIn .28s ease-out both}
+@keyframes revelationDialogIn{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+.revelation-detail-dialog::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(8px)}
+.revelation-detail-image{min-height:560px;max-height:84dvh;display:grid;place-items:center;padding:30px;background:radial-gradient(ellipse at center,rgba(201,168,76,.12),rgba(0,0,0,.38) 75%);border-right:1px solid rgba(201,168,76,.2)}
+.revelation-detail-image img{display:block;width:100%;height:100%;max-height:78dvh;object-fit:contain;object-position:center;filter:drop-shadow(0 16px 38px rgba(0,0,0,.45))}
+.revelation-detail-copy{align-self:center;padding:54px 42px 38px}
+.revelation-detail-copy .ey{margin-bottom:14px}
+.revelation-detail-copy h2{margin-bottom:18px;font-size:clamp(2rem,4vw,3rem)}
+.revelation-detail-description{color:var(--t1);font-size:.98rem;line-height:1.85;font-weight:300}
+.revelation-detail-price{margin:28px 0 16px;padding:16px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;border-block:1px solid rgba(201,168,76,.3)}
+.revelation-detail-price span{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--t2)}
+.revelation-detail-price strong{color:var(--gl);font:600 2.45rem var(--fd);white-space:nowrap}
+.revelation-detail-note{margin:0 0 23px;color:var(--t2);font-size:.8rem;line-height:1.7}
+.revelation-detail-whatsapp{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-align:center}
+.revelation-detail-close{position:absolute;z-index:2;top:14px;right:14px;width:44px;height:44px;border:1px solid rgba(201,168,76,.46);border-radius:50%;background:rgba(8,8,8,.86);color:var(--gl);font-size:1.7rem;line-height:1;cursor:pointer;transition:transform .2s,background .2s}
+.revelation-detail-close:hover{transform:rotate(90deg);background:rgba(201,168,76,.14)}
+@media(max-width:1180px){.revelation-price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.revelation-price-photo{height:390px}}
+@media(max-width:700px){.revelation-price-grid{grid-template-columns:minmax(0,1fr);gap:18px}.revelation-price-photo{height:min(112vw,440px);min-height:340px;padding:12px}.revelation-price-copy{padding:21px}.revelation-detail-dialog{width:min(560px,94vw);max-height:92dvh}.revelation-detail-dialog[open]{display:block}.revelation-detail-image{height:42dvh;min-height:270px;max-height:390px;padding:20px;border-right:0;border-bottom:1px solid rgba(201,168,76,.2)}.revelation-detail-image img{max-height:38dvh}.revelation-detail-copy{padding:28px 24px 24px}.revelation-detail-copy h2{font-size:2rem}.revelation-detail-price{margin:20px 0 13px}.revelation-detail-whatsapp{width:100%}}
+@media(prefers-reduced-motion:reduce){.revelation-price-card,.revelation-detail-dialog[open]{animation:none}.revelation-price-card,.revelation-price-photo img,.revelation-details-button,.revelation-detail-close{transition:none}}
